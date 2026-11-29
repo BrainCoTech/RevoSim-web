@@ -6,10 +6,11 @@
     "EU": 13,
     "NA": 200,
     "OC": 0,
-    "SA": 0,
+    "SA": 1,
     "UN": 0
   },
   "countries": {
+    "AR": 1,
     "BE": 2,
     "CA": 3,
     "CH": 2,
@@ -31,12 +32,12 @@
     "US": 197,
     "VN": 2
   },
-  "countries_count": 20,
+  "countries_count": 21,
   "metric": "GoatCounter location visits; not all-time unique people",
   "path": "/RevoSim-web/",
   "provider": "GoatCounter",
   "site": "https://davidlxu.goatcounter.com",
   "started_at": "2026-09-20T00:00:00Z",
-  "total_visits": 453,
-  "updated_at": "2026-11-28T18:55:51+00:00"
+  "total_visits": 454,
+  "updated_at": "2026-11-29T00:36:58+00:00"
 }
