@@ -2,7 +2,7 @@
   "continents": {
     "AF": 0,
     "AN": 0,
-    "AS": 282,
+    "AS": 284,
     "EU": 17,
     "NA": 214,
     "OC": 0,
@@ -10,6 +10,7 @@
     "UN": 0
   },
   "countries": {
+    "AE": 1,
     "AR": 1,
     "BE": 2,
     "CA": 3,
@@ -19,7 +20,7 @@
     "DE": 4,
     "FR": 2,
     "GB": 3,
-    "HK": 49,
+    "HK": 50,
     "IN": 4,
     "IT": 2,
     "JP": 80,
@@ -33,12 +34,12 @@
     "US": 211,
     "VN": 2
   },
-  "countries_count": 22,
+  "countries_count": 23,
   "metric": "GoatCounter location visits; not all-time unique people",
   "path": "/RevoSim-web/",
   "provider": "GoatCounter",
   "site": "https://davidlxu.goatcounter.com",
   "started_at": "2026-09-20T00:00:00Z",
-  "total_visits": 514,
-  "updated_at": "2026-12-07T08:05:10+00:00"
+  "total_visits": 516,
+  "updated_at": "2026-12-07T21:51:11+00:00"
 }
