@@ -2,9 +2,9 @@
   "continents": {
     "AF": 0,
     "AN": 0,
-    "AS": 296,
+    "AS": 299,
     "EU": 17,
-    "NA": 226,
+    "NA": 228,
     "OC": 1,
     "SA": 1,
     "UN": 0
@@ -28,11 +28,11 @@
     "KR": 15,
     "MY": 1,
     "PK": 1,
-    "SG": 57,
+    "SG": 60,
     "TH": 1,
     "TR": 2,
     "TW": 24,
-    "US": 222,
+    "US": 224,
     "VN": 2
   },
   "countries_count": 24,
@@ -41,6 +41,6 @@
   "provider": "GoatCounter",
   "site": "https://davidlxu.goatcounter.com",
   "started_at": "2026-09-20T00:00:00Z",
-  "total_visits": 541,
-  "updated_at": "2026-12-13T02:51:08+00:00"
+  "total_visits": 546,
+  "updated_at": "2026-12-14T07:50:19+00:00"
 }
