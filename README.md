@@ -2,7 +2,7 @@
 
 Project website for **RevoSim: Scalable Multimodal Tactile Simulation for Dexterous Manipulation**.
 
-The site presents five tactile modalities, synchronized contact examples, and manipulation videos with LeRobot data collection support. The paper is coming soon.
+The site presents five tactile modalities, synchronized contact examples, and manipulation videos with LeRobot data collection support. The homepage shows two Revo3 hands manipulating four dice. The two pressure maps use the same replay sample (864) as the rendered hands. Each map shows 451 pressure channels, summed across the two dice. Warmer colors denote stronger responses on a shared relative scale.
 
 Website: [braincotech.github.io/RevoSim-web](https://braincotech.github.io/RevoSim-web/)
 
