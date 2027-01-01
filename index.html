@@ -13,7 +13,7 @@
   <link rel="canonical" href="https://braincotech.github.io/RevoSim-web/">
   <title>RevoSim · Scalable Multimodal Tactile Simulation</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=dice-1">
+  <link rel="stylesheet" href="styles.css?v=readability-1">
   <script src="script.js?v=dice-1" defer></script>
   <script src="analytics.js?v=goatcounter-2" defer></script>
   <link rel="stylesheet" href="visitors.css?v=goatcounter-2">
@@ -61,76 +61,78 @@
   <main>
     <section class="section modalities" id="modalities" aria-labelledby="modalities-title">
       <div class="wrap">
-        <div class="section-heading"><div><p class="eyebrow">01 / TACTILE MODALITIES</p><h2 id="modalities-title">Different views<br>of the same contact.</h2></div><p>RevoSim brings two sensor families into one simulator: visuotactile sensing at the five fingertips, and piezoresistive sensing across the palm and finger pads. They capture different aspects of contact.</p></div>
+        <div class="section-heading"><h2 id="modalities-title">Tactile sensing</h2><p>Each hand combines optical sensors at five fingertips with piezoresistive sensors across the palm and finger pads.</p></div>
         <figure class="tactile-motion" id="tactile-motion" aria-labelledby="tactile-motion-title">
-          <div class="tactile-motion-heading"><div><p class="eyebrow">SYNCHRONIZED TACTILE DEMO</p><h3 id="tactile-motion-title">Touch in motion.</h3></div><p>MT · Ten probes across both hands</p></div>
+          <div class="tactile-motion-heading"><h3 id="tactile-motion-title">Ten probes across both MT hands</h3></div>
           <video controls muted playsinline loop preload="none" poster="assets/mt-ten-probes.jpg" width="2560" height="1600" aria-label="Ten probes slide across both MT hands as fingertip images, forces, torques and pressure maps update">
             <source src="assets/mt-ten-probes.mp4" type="video/mp4">
             <a href="assets/mt-ten-probes.mp4">Download the tactile contact video</a>.
           </video>
-          <figcaption><p>Ten probes press and slide across the fingertips, finger pads, sides of the fingers and palms of both MT hands. The fingertip images, force and torque readings, and pressure maps update in sync with each contact.</p><a href="assets/mt-ten-probes.mp4" download>Download video ↓</a></figcaption>
+          <figcaption><p>As the probes slide over the fingertips, finger pads, sides and palms, the images, force readings, torques and pressure maps update together.</p><a href="assets/mt-ten-probes.mp4" download>Download video ↓</a></figcaption>
         </figure>
-        <div class="contact-context"><span class="sample-label">ONE RECORDED CONTACT EXAMPLE</span><p>All five examples share the same simulation frame from RevoBench, Cup grasp task · right ring fingertip</p></div>
+        <div class="contact-context"><p>All five views show the same frame from a RevoBench cup grasp. Fingertip readings come from the right ring finger.</p></div>
         <div class="modality-gallery">
           <article class="modality-card">
             <div class="modality-visual rgb-visual"><img src="assets/modalities/rgb.png" width="320" height="240" alt="Rendered RGB tactile image of the right ring fingertip during cup contact" loading="lazy"></div>
-            <div class="modality-copy"><p class="modality-kicker">01 / OPTICAL APPEARANCE</p><h3>RGB</h3><p>The tactile camera’s view of contact, rendered from indentation using GPU-Taxim and a real no-contact background.</p><p class="modality-shape">240 × 320 · 3 color channels per fingertip</p></div>
+            <div class="modality-copy"><h3>RGB</h3><p>The tactile camera’s view of contact, rendered from indentation using GPU-Taxim and a real no-contact background.</p><p class="modality-shape">240 × 320 · 3 color channels per fingertip</p></div>
           </article>
           <article class="modality-card">
             <div class="modality-visual"><img src="assets/modalities/depth.svg" width="540" height="410" alt="Indentation heatmap with a 0 to 2 millimeter color scale, showing the same cup contact" loading="lazy"></div>
-            <div class="modality-copy"><p class="modality-kicker">02 / CONTACT GEOMETRY</p><h3>Depth</h3><p>How far the fingertip surface is indented, and where. The heatmap displays a metric depth field; the recorded values are in meters.</p><p class="modality-shape">240 × 320 · one depth value per pixel</p></div>
+            <div class="modality-copy"><h3>Depth</h3><p>The heatmap shows fingertip indentation in meters.</p><p class="modality-shape">240 × 320 · one depth value per pixel</p></div>
           </article>
           <article class="modality-card">
             <div class="modality-visual compact-visual"><img src="assets/modalities/marker.svg" width="540" height="410" alt="Calibrated marker locations with camera-plane displacement arrows enlarged threefold" loading="lazy"></div>
-            <div class="modality-copy"><p class="modality-kicker">03 / SURFACE DEFORMATION</p><h3>Marker</h3><p>Local 3D displacement at calibrated surface markers. The arrows show the camera-plane projection, enlarged threefold for visibility.</p><p class="modality-shape">100 × 3 · fixed marker slots with validity masks</p></div>
+            <div class="modality-copy"><h3>Marker</h3><p>Local 3D displacement at calibrated surface markers. The arrows show the camera-plane projection, enlarged threefold for visibility.</p><p class="modality-shape">100 × 3 · fixed marker slots with validity masks</p></div>
           </article>
           <article class="modality-card modality-wide">
             <div class="modality-visual"><img src="assets/modalities/wrench.svg" width="800" height="440" alt="Six measured contact-wrench components for the same fingertip: three forces in newtons and three torques in newton-meters" loading="lazy"></div>
-            <div class="modality-copy"><p class="modality-kicker">04 / RESULTANT CONTACT LOAD</p><h3>6D force &amp; torque</h3><p>Three forces and three torques in the fingertip’s local frame. RevoBench computes this contact wrench from normal and friction contact records, with moments about the pad origin.</p><p class="modality-shape">Fx, Fy, Fz [N] · Tx, Ty, Tz [N·m]</p></div>
+            <div class="modality-copy"><h3>6D force &amp; torque</h3><p>Three forces and three torques in the fingertip’s local frame. RevoBench computes this contact wrench from normal and friction contact records, with moments about the pad origin.</p><p class="modality-shape">Fx, Fy, Fz [N] · Tx, Ty, Tz [N·m]</p></div>
           </article>
           <article class="modality-card modality-wide">
             <div class="modality-visual compact-visual"><img src="assets/modalities/pressure.svg" width="800" height="440" alt="Right-hand pressure responses on calibrated palm and finger-pad taxels; gray taxels are unloaded and teal surfaces are optical pads" loading="lazy"></div>
-            <div class="modality-copy"><p class="modality-kicker">05 / DISTRIBUTED HAND CONTACT</p><h3>Piezoresistive pressure</h3><p>Scalar responses over the palm and finger pads. These taxels cover different regions from the optical fingertips, revealing contact across the hand.</p><p class="modality-shape">285 taxels · 11 regions per hand</p></div>
+            <div class="modality-copy"><h3>Piezoresistive pressure</h3><p>Each taxel reports a nonnegative, unitless response to contact on the palm or finger pads.</p><p class="modality-shape">285 taxels · 11 regions per hand</p></div>
           </article>
         </div>
-        <div class="modality-reading"><div><h3>Fingertip detail.<br>Whole-hand coverage.</h3><p>RGB, depth, and markers describe local fingertip contact in different forms. The 6D wrench summarizes the resultant load; distributed pressure preserves where the hand makes contact.</p></div><div class="modality-notes"><p><strong>Reading the examples.</strong> Pressure is a nonnegative, unitless sensor response. The hand is shown in a fixed reference pose; finger taxel arrays are aligned and arranged within the pads for readability.</p><p>RGB and marker displacement are separate outputs; the plotted vectors do not warp the RGB image. The 6D example is a simulator-derived contact wrench.</p></div></div>
+        <details class="modality-reading">
+          <summary>How to read the measurements</summary>
+          <p>The pressure map uses a fixed hand pose. Finger taxels are aligned within each pad for readability.</p>
+          <p>RGB and marker displacement are separate outputs. The arrows do not distort the RGB image. The simulator computes the 6D wrench from contact records.</p>
+        </details>
       </div>
     </section>
 
     <section class="section method" id="method" aria-labelledby="method-title">
       <div class="wrap">
-        <div class="section-heading"><div><p class="eyebrow">02 / THE FRAMEWORK</p><h2 id="method-title">From contact geometry<br>to synchronized touch.</h2></div><p>RevoSim models the BrainCo Revo3 hand in Isaac Lab. Geometry-aware taxel responses and adaptive fingertip sampling produce aligned tactile observations for simulation-based robot learning.</p></div>
+        <div class="section-heading"><h2 id="method-title">Simulation method</h2><p>RevoSim models the BrainCo Revo3 hand in Isaac Lab. It samples fingertip contact and whole-hand pressure at the same simulation step.</p></div>
         <div class="method-steps">
-          <article><span class="step-label">01 / PRESSURE</span><h3>Follow the hand’s surface.</h3><p>Object penetration drives each taxel’s calibrated response. Diffusion follows the curved sensing surface, accounts for surface normals, and preserves the total response.</p></article>
-          <article><span class="step-label">02 / DEPTH</span><h3>Spend rays where contact occurs.</h3><p>A coarse 32 × 24 map localizes contact. A 25 × 40 sampling lattice tracks that region, then reconstructs a dense 240 × 320 fingertip observation.</p></article>
-          <article><span class="step-label">03 / APPEARANCE & MOTION</span><h3>Render and deform together.</h3><p>Depth drives the RGB renderer and marker dilation. A temporal shear model contributes tangential deformation at 100 calibrated marker locations per fingertip.</p></article>
+          <article><h3>Pressure diffusion</h3><p>Object penetration drives each taxel’s calibrated response. Diffusion follows the curved sensing surface, accounts for surface normals, and preserves the total response.</p></article>
+          <article><h3>Adaptive depth sampling</h3><p>A coarse 32 × 24 map localizes contact. A 25 × 40 sampling lattice tracks that region, then reconstructs a dense 240 × 320 fingertip observation.</p></article>
+          <article><h3>RGB and marker motion</h3><p>Depth drives the RGB renderer and marker dilation. A temporal shear model contributes tangential deformation at 100 calibrated marker locations per fingertip.</p></article>
         </div>
         <figure class="wide-figure"><img src="assets/grasping.webp" alt="Four views of simulated object grasping, with whole-palm pressure and five fingertip depth observations below" width="2000" height="515" loading="lazy"><figcaption>Whole-hand pressure and five fingertip depth observations during simulated object grasping.</figcaption></figure>
-        <div class="abstract-line"><h3>Learning with touch</h3><p>The paper studies in-hand manipulation and grasping in simulation. These experiments provide a foundation for future sim-to-real transfer.</p></div>
       </div>
     </section>
 
     <section class="section scalability" id="scalability" aria-labelledby="scale-title">
       <div class="wrap">
-        <div class="section-heading"><div><p class="eyebrow">03 / SCALABILITY</p><h2 id="scale-title">Tactile simulation,<br>in parallel.</h2></div><p>Measurements on one NVIDIA RTX 5090. Memory use depends on the selected observations; the largest reported configuration excludes RGB.</p></div>
+        <div class="section-heading"><h2 id="scale-title">GPU memory use</h2><p>Measured on one NVIDIA RTX 5090. The number of parallel environments depends on which sensor outputs are enabled.</p></div>
         <div class="stats">
           <article><p class="stat-number">4,096</p><h3>Parallel environments</h3><p>Depth-conditioned marker displacement at 31.36 GiB, with RGB excluded.</p></article>
           <article><p class="stat-number">9.2<span> GiB</span></p><h3>Depth at 1,024 environments</h3><p>Compared with TacMap’s 30.6 GiB in the paper’s depth-only benchmark.</p></article>
-          <article><p class="stat-number">~70<span>%</span></p><h3>Lower depth memory use</h3><p>At 1,024 environments in that comparison. These figures measure memory capacity.</p></article>
+          <article><p class="stat-number">~70<span>%</span></p><h3>Lower depth memory use</h3><p>Relative to TacMap at 1,024 environments with depth alone.</p></article>
         </div>
-        <p class="scale-note">Adding RGB increases memory use. The cumulative setting with depth, pressure, markers, and RGB reaches capacity at 1,024 environments in the reported benchmark.</p>
+        <p class="scale-note">With depth, pressure, markers and RGB enabled together, GPU memory fills at 1,024 environments.</p>
       </div>
     </section>
 
     <section class="section demos" id="demos" aria-labelledby="demos-title">
       <div class="wrap">
-        <div class="section-heading"><div><p class="eyebrow">04 / DATA COLLECTION</p><h2 id="demos-title">Manipulation in motion.<br>Ready for LeRobot.</h2></div><p>RevoSim supports data collection in the LeRobot dataset format. The demonstrations below show manipulation together with camera views, whole-hand pressure, fingertip observations, and recorded trajectories.</p></div>
-        <article class="demo-feature"><div class="video-frame"><video controls muted playsinline preload="none" poster="assets/hang-cup-revosim.jpg?v=brainco-revo3" aria-label="Cup hanging demonstration with synchronized visual and tactile observations"><source src="assets/hang-cup-revosim.mp4?v=brainco-revo3" type="video/mp4">Your browser does not support embedded video. <a href="assets/hang-cup-revosim.mp4?v=brainco-revo3">Download the cup hanging video.</a></video></div><div class="demo-caption"><div><span class="step-label">DEMO 01</span><h3>Cup hanging</h3></div><p>Multi-view manipulation with fingertip sensing and whole-hand pressure.</p><a href="assets/hang-cup-revosim.mp4?v=brainco-revo3" download aria-label="Download cup hanging video">Download video <span aria-hidden="true">↓</span></a></div></article>
+        <div class="section-heading"><h2 id="demos-title">LeRobot recordings</h2><p>Each recording pairs the robot’s trajectory with camera views, fingertip observations and whole-hand pressure.</p></div>
+        <article class="demo-feature"><div class="video-frame"><video controls muted playsinline preload="none" poster="assets/hang-cup-revosim.jpg?v=brainco-revo3" aria-label="Cup hanging demonstration with synchronized visual and tactile observations"><source src="assets/hang-cup-revosim.mp4?v=brainco-revo3" type="video/mp4">Your browser does not support embedded video. <a href="assets/hang-cup-revosim.mp4?v=brainco-revo3">Download the cup hanging video.</a></video></div><div class="demo-caption"><div><h3>Cup hanging</h3></div><a href="assets/hang-cup-revosim.mp4?v=brainco-revo3" download aria-label="Download cup hanging video">Download video <span aria-hidden="true">↓</span></a></div></article>
         <div class="demo-grid">
-          <article><div class="video-frame"><video controls muted playsinline preload="none" poster="assets/hammer_lerobot.jpg?v=brainco-revo3" aria-label="Hammer manipulation demonstration recorded for LeRobot"><source src="assets/hammer_lerobot.mp4?v=brainco-revo3" type="video/mp4">Your browser does not support embedded video. <a href="assets/hammer_lerobot.mp4?v=brainco-revo3">Download the hammer video.</a></video></div><div class="demo-caption"><div><span class="step-label">DEMO 02 / LEROBOT</span><h3>Hammer manipulation</h3></div><a href="assets/hammer_lerobot.mp4?v=brainco-revo3" download aria-label="Download hammer manipulation video">Download <span aria-hidden="true">↓</span></a></div></article>
-          <article><div class="video-frame"><video controls muted playsinline preload="none" poster="assets/tray_lerobot.jpg?v=brainco-revo3" aria-label="Tray carrying demonstration recorded for LeRobot"><source src="assets/tray_lerobot.mp4?v=brainco-revo3" type="video/mp4">Your browser does not support embedded video. <a href="assets/tray_lerobot.mp4?v=brainco-revo3">Download the tray carrying video.</a></video></div><div class="demo-caption"><div><span class="step-label">DEMO 03 / LEROBOT</span><h3>Tray carrying</h3></div><a href="assets/tray_lerobot.mp4?v=brainco-revo3" download aria-label="Download tray carrying video">Download <span aria-hidden="true">↓</span></a></div></article>
+          <article><div class="video-frame"><video controls muted playsinline preload="none" poster="assets/hammer_lerobot.jpg?v=brainco-revo3" aria-label="Hammer manipulation demonstration recorded for LeRobot"><source src="assets/hammer_lerobot.mp4?v=brainco-revo3" type="video/mp4">Your browser does not support embedded video. <a href="assets/hammer_lerobot.mp4?v=brainco-revo3">Download the hammer video.</a></video></div><div class="demo-caption"><div><h3>Hammer manipulation</h3></div><a href="assets/hammer_lerobot.mp4?v=brainco-revo3" download aria-label="Download hammer manipulation video">Download <span aria-hidden="true">↓</span></a></div></article>
+          <article><div class="video-frame"><video controls muted playsinline preload="none" poster="assets/tray_lerobot.jpg?v=brainco-revo3" aria-label="Tray carrying demonstration recorded for LeRobot"><source src="assets/tray_lerobot.mp4?v=brainco-revo3" type="video/mp4">Your browser does not support embedded video. <a href="assets/tray_lerobot.mp4?v=brainco-revo3">Download the tray carrying video.</a></video></div><div class="demo-caption"><div><h3>Tray carrying</h3></div><a href="assets/tray_lerobot.mp4?v=brainco-revo3" download aria-label="Download tray carrying video">Download <span aria-hidden="true">↓</span></a></div></article>
         </div>
-        <div class="results-note"><span class="eyebrow">FURTHER EVALUATION</span><h3>Qualitative results coming soon.</h3><p>Additional task comparisons and tactile evaluation results will be added as they become available.</p></div>
       </div>
     </section>
     <section class="citation wrap" id="citation" aria-labelledby="citation-title">
@@ -170,6 +172,6 @@
       </details>
     </div>
   </main>
-  <footer class="footer wrap"><a class="wordmark" href="#top">RevoSim<span>/</span></a><p>Scalable Multimodal Tactile Simulation for Dexterous Manipulation<br>Contact us: <a href="mailto:davidxulixin@gmail.com">davidxulixin@gmail.com</a></p><a href="#top">Back to top ↑</a></footer>
+  <footer class="footer wrap"><a class="wordmark" href="#top">RevoSim<span>/</span></a><p><a href="mailto:davidxulixin@gmail.com">davidxulixin@gmail.com</a></p><a href="#top">Back to top ↑</a></footer>
 </body>
 </html>
